@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NMedia</string>
+    <string name="need_permission">Требуется разрешение на определение местоположения</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+    <string name="empty">Пусто</string>
+    <string name="to_markers">К маркерам</string>
+    <string name="enter_text">Введите текст</string>
+    <string name="menu_description">Меню</string>
+    <string name="icon_marker">Иконка маркера</string>
+    <string name="add_description">Кнопка добавить маркер</string>
+    <string name="remove_description">кнопка удалить маркер</string>
+    <string name="my_location_desription">Кнопка моя локация</string>
+</resources>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">NMedia</string>
+    <string name="need_permission">Location permission required</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="empty">Empty</string>
+    <string name="to_markers">To markers</string>
+    <string name="enter_text">Enter text</string>
+    <string name="menu_description">Menu</string>
+    <string name="icon_marker">Icon marker</string>
+    <string name="add_description">Button add marker</string>
+    <string name="remove_description">Button remove marker</string>
+    <string name="my_location_desription">Button my location</string>
+
+</resources>

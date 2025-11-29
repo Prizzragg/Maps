@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/fragmentMaps">
+
+    <fragment
+        android:id="@+id/fragmentMaps"
+        android:name="ru.netology.nmedia.ui.ui.MapFragment"
+        android:label="FragmentMaps"
+        tools:layout="@layout/fragment_maps">
+        <action
+            android:id="@+id/action_fragmentMaps_to_markersFragment"
+            app:destination="@id/markersFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/markersFragment"
+        android:name="ru.netology.nmedia.ui.ui.MarkersFragment"
+        android:label="MarkersFragment"
+        tools:layout="@layout/markers_fragment">
+        <action
+            android:id="@+id/action_markersFragment_to_fragmentMaps"
+            app:destination="@id/fragmentMaps"
+            app:popUpTo="@id/fragmentMaps"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
